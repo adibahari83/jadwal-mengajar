@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Jadwal Mengajar Anti Bentrok">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="102" fill="url(#bg)"/>
+  <rect x="150" y="76" width="38" height="72" rx="12" fill="#BFDBFE"/>
+  <rect x="324" y="76" width="38" height="72" rx="12" fill="#BFDBFE"/>
+  <rect x="92" y="112" width="328" height="296" rx="34" fill="#F8FAFC"/>
+  <path d="M92 146C92 127.222 107.222 112 126 112H386C404.778 112 420 127.222 420 146V194H92V146Z" fill="#FFFFFF"/>
+  <line x1="92" y1="194" x2="420" y2="194" stroke="#E2E8F0" stroke-width="6"/>
+  <rect x="128" y="232" width="72" height="54" rx="10" fill="#CBD5E1"/>
+  <rect x="220" y="232" width="72" height="54" rx="10" fill="#10B981"/>
+  <rect x="312" y="232" width="72" height="54" rx="10" fill="#CBD5E1"/>
+  <rect x="128" y="308" width="72" height="54" rx="10" fill="#CBD5E1"/>
+  <rect x="220" y="308" width="72" height="54" rx="10" fill="#CBD5E1"/>
+  <rect x="312" y="308" width="72" height="54" rx="10" fill="#2563EB"/>
+  <path d="M240 259L252 271L274 247" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

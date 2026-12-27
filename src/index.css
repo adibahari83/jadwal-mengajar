@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+/* Custom thin horizontal scrollbar for matrix tables */
+.matrix-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.matrix-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.matrix-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.matrix-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Print Layout (@media print) — Kop Sekolah, Matriks Bersih, Tanda Tangan */
+@media print {
+  @page {
+    size: landscape;
+    margin: 10mm 12mm;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 9pt !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-container {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .matrix-scroll {
+    overflow: visible !important;
+  }
+
+  table.print-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    page-break-inside: auto;
+    font-size: 8pt !important;
+  }
+
+  table.print-table thead {
+    display: table-header-group;
+  }
+
+  table.print-table tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  table.print-table th,
+  table.print-table td {
+    border: 1px solid #334155 !important;
+    padding: 4px 5px !important;
+    vertical-align: top !important;
+    position: static !important;
+    box-shadow: none !important;
+  }
+
+  table.print-table th {
+    background-color: #e2e8f0 !important;
+    color: #0f172a !important;
+    font-weight: 700 !important;
+  }
+
+  .print-break-row td {
+    background-color: #f1f5f9 !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+    padding: 3px !important;
+  }
+
+  .print-signatures {
+    page-break-inside: avoid;
+    margin-top: 24px !important;
+  }
+}
+
+.print-only {
+  display: none;
+}

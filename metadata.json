@@ -1,0 +1,6 @@
+{
+  "name": "Jadwal Mengajar Anti Bentrok",
+  "description": "Aplikasi Progressive Web App (PWA) penyusun jadwal pelajaran sekolah otomatis berbasis batasan (constraint-based), anti bentrok guru/kelas/ruang, berjalan 100% offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
